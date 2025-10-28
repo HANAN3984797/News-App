@@ -1,0 +1,5 @@
+- [x] Install react-router-dom
+- [x] Update App.js to add routing with BrowserRouter, Routes, Route for /, /cricket, /google
+- [x] Modify News.js to accept category prop and filter articles accordingly
+- [x] Update Navbar.js to use Link instead of <a> for internal navigation
+- [ ] Test the application
